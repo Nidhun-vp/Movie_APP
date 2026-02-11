@@ -1,16 +1,52 @@
-# React + Vite
+# Movie Dashboard App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + Vite movie browsing application with pagination, search, sorting, and favorites management.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+##  Features
 
-## React Compiler
+###  Authentication
+- Signup Page
+- Login Page
+- Basic validation
+- Redirect to dashboard after login
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+###  Movies Dashboard
+- Paginated API integration
+- API Pagination (server-side only)
+- Search (Frontend only)
+  - Search by movie title
+  - Search by character name
+- Sorting (Frontend only)
+  - Title A-Z / Z-A
+  - Popularity Low-High / High-Low
 
-## Expanding the ESLint configuration
+###  Favorites
+- Add / Remove favorites
+- Persistent using localStorage
+- Survives page refresh
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+###  Extra Features
+- Dark / Light mode toggle
+- Clean UI
+- Context API state management
+
+---
+
+
+
+---
+
+## API 
+
+https://jsonfakery.com/movies/paginated?page=<page_number>
+
+---
+
+##  Installation
+git clone https://github.com/Nidhun-vp/Movie_APP.git
+cd movie_app
+npm i
+npm run dev
+
